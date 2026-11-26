@@ -1,0 +1,793 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(rgba(245,247,255,.90), rgba(245,247,255,.90)), url("library-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+nav button {
+    padding: 11px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,.2);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav button:hover {
+    background: white;
+    color: #667eea;
+    transform: translateY(-2px);
+}
+
+.section {
+    padding: 45px;
+    min-height: 550px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+button {
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(102,126,234,.35);
+}
+
+button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+/* HOME */
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg,rgba(255,255,255,.96),rgba(240,235,255,.96));
+    padding: 65px 25px;
+    border-radius: 20px;
+    max-width: 950px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    border: 2px solid #e5ddff;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #5a45b5;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 18px;
+    color: #555;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: white;
+    padding: 28px;
+    width: 280px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,.12);
+    border-top: 5px solid #667eea;
+    transition: .3s;
+}
+
+.feature:nth-child(2) {
+    border-top-color: #f093fb;
+}
+
+.feature:nth-child(3) {
+    border-top-color: #43e97b;
+}
+
+.feature:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.18);
+}
+
+.feature h3 {
+    margin-bottom: 12px;
+    color: #4b3c99;
+}
+
+/* BOOKS */
+.page-box {
+    max-width: 1100px;
+    margin: auto;
+    background: rgba(255,255,255,.92);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.12);
+}
+
+.page-box h2 {
+    text-align: center;
+    color: #5a45b5;
+    margin-bottom: 20px;
+}
+
+#searchBox {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 25px;
+    border: 2px solid #d8d1ff;
+    border-radius: 9px;
+    background: #faf9ff;
+    outline: none;
+    font-size: 15px;
+}
+
+#searchBox:focus {
+    border-color: #667eea;
+    background: white;
+}
+
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.book {
+    background: white;
+    width: 270px;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+    border-left: 6px solid #667eea;
+    transition: .3s;
+}
+
+.book:nth-child(2n) {
+    border-left-color: #f093fb;
+}
+
+.book:nth-child(3n) {
+    border-left-color: #43e97b;
+}
+
+.book:hover {
+    transform: translateY(-5px);
+}
+
+.book h3 {
+    margin-bottom: 10px;
+    color: #4b3c99;
+}
+
+.book p {
+    margin: 8px 0;
+}
+
+.available {
+    color: #159947;
+    font-weight: bold;
+}
+
+.unavailable {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.book-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.book-actions button {
+    flex: 1 1 100%;
+}
+
+.book-actions .preview-button {
+    background: linear-gradient(135deg,#16a085,#117864);
+}
+
+/* LOGIN / REGISTER */
+.login-box {
+    background: white;
+    width: 400px;
+    max-width: 95%;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    border: 2px solid #e5ddff;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #5a45b5;
+}
+
+.login-box input,
+.login-box select {
+    display: block;
+    width: 100%;
+    height: 48px;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border: 2px solid #d8d1ff;
+    border-radius: 9px;
+    background: #faf9ff;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-box input:focus,
+.login-box select:focus {
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 5px rgba(102,126,234,.2);
+}
+
+.login-box > button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+    font-size: 16px;
+}
+
+#loginMessage,
+#registerMessage {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #f1efff;
+    text-align: center;
+    font-weight: bold;
+}
+
+#registerLink,
+#adminDemo,
+.register-existing {
+    margin-top: 15px;
+    padding: 13px;
+    border: 1px solid #d8d1ff;
+    border-radius: 9px;
+    background: #faf9ff;
+    text-align: center;
+}
+
+#adminDemo {
+    background: #fff5d6;
+    border-color: #f0c36d;
+}
+
+.link-button {
+    background: none !important;
+    color: #5a45b5 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: auto !important;
+    text-decoration: underline;
+    box-shadow: none !important;
+}
+
+/* USER PROFILE / DASHBOARD */
+.profile-box {
+    max-width: 900px;
+    margin: 0 auto 25px;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.13);
+}
+
+.profile-box h2 {
+    text-align: center;
+    color: #5a45b5;
+    margin-bottom: 25px;
+}
+
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.profile-card {
+    padding: 20px;
+    border-radius: 13px;
+    background: linear-gradient(135deg,#f5f3ff,#eef1ff);
+    border: 2px solid #ded8ff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: .3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(100,100,200,.2);
+}
+
+.profile-label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.profile-value {
+    font-size: 17px;
+    font-weight: bold;
+    color: #243447;
+    word-break: break-word;
+}
+
+.welcome-box {
+    max-width: 900px;
+    margin: auto auto 25px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.dashboard-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.dashboard-title,
+.history-title {
+    color: #5a45b5;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+#borrowedBooks .admin-book {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 13px;
+    border-left: 6px solid #43e97b;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+
+#borrowedBooks .admin-book h3,
+.transaction h3 {
+    color: #4b3c99;
+    margin-bottom: 10px;
+}
+
+#transactionHistory {
+    margin-bottom: 25px;
+}
+
+.transaction {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 13px;
+    border-left: 6px solid #764ba2;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+
+.transaction p {
+    margin: 8px 0;
+}
+
+.borrowed {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+.returned {
+    color: #159947;
+    font-weight: bold;
+}
+
+.no-history {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+.logout-button {
+    margin-top: 20px;
+    background: linear-gradient(135deg,#ff6b6b,#c0392b);
+}
+
+/* ADMIN */
+.admin-container {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,.95);
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.13);
+}
+
+.admin-container > h2 {
+    text-align: center;
+    color: #5a45b5;
+    margin-bottom: 25px;
+}
+
+.admin-form {
+    background: linear-gradient(135deg,#f5f3ff,#eef1ff);
+    padding: 25px;
+    border-radius: 13px;
+    border: 2px solid #ded8ff;
+    margin-bottom: 30px;
+}
+
+.admin-form h3 {
+    margin-bottom: 15px;
+    color: #4b3c99;
+}
+
+.admin-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #d8d1ff;
+    border-radius: 8px;
+    outline: none;
+}
+
+.admin-form input:focus {
+    border-color: #667eea;
+}
+
+.admin-form label {
+    display: block;
+    margin-top: 12px;
+    color: #4b3c99;
+}
+
+.hint {
+    color: #555;
+    font-size: 13px;
+    margin: 4px 0 12px;
+}
+
+.admin-book {
+    background: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.admin-book button {
+    margin-top: 10px;
+}
+
+.admin-book .delete-button {
+    background: linear-gradient(135deg,#ff6b6b,#c0392b);
+}
+
+.manage-title {
+    color: #5a45b5;
+    margin-bottom: 15px;
+}
+
+/* PDF PREVIEW */
+.pdf-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0,0,0,.78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pdf-modal-content {
+    width: min(1100px, 100%);
+    height: min(90vh, 850px);
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.pdf-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+}
+
+.pdf-modal-header h3 {
+    overflow-wrap: anywhere;
+}
+
+.close-preview {
+    background: #c0392b;
+    white-space: nowrap;
+}
+
+#pdfFrame {
+    border: none;
+    width: 100%;
+    flex: 1;
+    background: #eee;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .section {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .profile-details {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .pdf-modal {
+        padding: 7px;
+    }
+
+    .pdf-modal-content {
+        height: 94vh;
+    }
+
+    .pdf-modal-header {
+        padding: 10px;
+    }
+
+    .pdf-modal-header h3 {
+        font-size: 16px;
+    }
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+header nav button {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+header nav button:hover {
+  text-decoration: underline;
+}
+
+.section {
+  padding: 35px 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.page-box {
+  text-align: center;
+}
+
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.book {
+  padding: 20px;
+  width: 260px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.login-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+/* NEW FEATURES: COPY AVAILABILITY, DUE DATES AND RESERVATION QUEUE */
+
+.availability-info {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.book .reserve-button {
+    background: linear-gradient(135deg, #f39c12, #d35400);
+}
+
+#myReservations {
+    margin-bottom: 25px;
+}
+
+.reservation-card {
+    border-left-color: #f39c12;
+}
+
+.cancel-reservation {
+    margin-top: 8px;
+    background: linear-gradient(135deg, #ff6b6b, #c0392b);
+}
+
+.admin-form input[type="number"] {
+    max-width: 100%;
+}
+
+
+/* BOOK LOCATION */
+.book-location {
+    color: #4b3c99;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.location-form-title {
+    color: #4b3c99;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+
+/* ADMIN DASHBOARD SUMMARY AND TRANSACTION TABLE */
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 14px;
+  margin: 18px 0 30px;
+}
+.admin-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 3px 10px #0002;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #51438f;
+}
+.admin-stat-card span { font-size: 14px; }
+.admin-stat-card strong { font-size: 28px; color: #29204f; }
+.admin-transaction-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #0002;
+  margin: 15px 0 28px;
+}
+.admin-transaction-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  text-align: left;
+}
+.admin-transaction-table th,
+.admin-transaction-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #e9e6f2;
+  font-size: 14px;
+}
+.admin-transaction-table th {
+  background: #51438f;
+  color: #fff;
+  white-space: nowrap;
+}
+.admin-transaction-table tbody tr:hover { background: #f7f5ff; }
+.transaction-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #e8f7ed;
+  color: #18733a;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.transaction-status.overdue { background: #ffebeb; color: #b42318; }
+.no-admin-transactions { padding: 18px; text-align: center; color: #666; }
+@media (max-width: 600px) {
+  .admin-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-stat-card { padding: 14px; }
+}
